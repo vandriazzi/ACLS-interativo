@@ -1,0 +1,37 @@
+{
+ "normal-4c-anim.gif": {
+  "origem": "https://commons.wikimedia.org/wiki/File:Ultrasound_of_human_heart_apical_4-cahmber_view.gif",
+  "autor": "Fruehaufsteher2",
+  "licenca": "CC BY-SA 3.0"
+ },
+ "tamponamento.gif": {
+  "origem": "https://commons.wikimedia.org/wiki/File:Pericardial_effusion_with_tamponade.gif",
+  "autor": "Jer5150",
+  "licenca": "CC BY-SA 3.0"
+ },
+ "vci-normal.gif": {
+  "origem": "https://commons.wikimedia.org/wiki/File:Inferior_vena_cava_ultrasound.gif",
+  "autor": "Tinss",
+  "licenca": "CC BY-SA 4.0"
+ },
+ "pulmao-praia.jpg": {
+  "origem": "https://commons.wikimedia.org/wiki/File:Sea_shore_sign_on_a_lung_ultrasound.jpg",
+  "autor": "Tinss",
+  "licenca": "CC BY-SA 4.0"
+ },
+ "pulmao-codigo-barras.jpg": {
+  "origem": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11460009/ (figura 2)",
+  "autor": "Beshara et al., Critical Care 2024 (Nuts and bolts of lung ultrasound)",
+  "licenca": "CC BY 4.0"
+ },
+ "tep-4c.jpg": {
+  "origem": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11567619/ (figura 4)",
+  "autor": "Panduranga et al., Cureus 2024",
+  "licenca": "CC BY 4.0"
+ },
+ "vci-colabada-cureus.jpg": {
+  "origem": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9720064/ (figura 7; a página mostra só o painel A)",
+  "autor": "Ilyas et al., Cureus 2022",
+  "licenca": "CC BY 4.0"
+ }
+}
